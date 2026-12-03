@@ -24,7 +24,7 @@ MPHY0058 Introduction to Programming in Biomedical Engineering — Group Coursew
 
 Use the course Conda environment, `MPHY0058_environment`, with NumPy, SciPy and Matplotlib installed. If this environment is not installed, create it using the module's setup instructions first. Part B also requires **OpenCV**, imported in Python as **`cv2`**.
 
-Group members use OpenCV **4.13.0** and **5.1.0** in their environments. The installation instructions below specify **4.13.0**. The notebook prints the installed version in Section 2.1.2.
+Group members use OpenCV **4.13.0** and **5.1.0** in their environments. The installation instructions below show how to install either version. The notebook prints the installed version in Section 2.1.2.
 
 ## Install OpenCV
 
@@ -34,6 +34,13 @@ Open **Anaconda Prompt** or **Miniforge Prompt**, depending on your Conda instal
 conda activate MPHY0058_environment
 conda install -c conda-forge "opencv=4.13.0"
 ```
+Alternatively, you can install OpenCV 5.1.0:
+
+```bat
+conda install -c conda-forge "opencv=5.1.0"
+```
+
+Choose either version; only one needs to be installed. If you already have OpenCV 5.1.0 installed, you can continue using it.
 
 Enter `y` if asked `Proceed ([y]/n)?`. Check the installation in the same environment:
 
