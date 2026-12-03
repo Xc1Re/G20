@@ -1,0 +1,9 @@
+method,heart_rate_bpm
+Optical FFT,55.15
+Optical peak detection,55.53
+Optical FFT with Hann window,55.15
+Video FFT,71.87
+Video peak detection,71.95
+Video segment 1,72.88
+Video segment 2,72.88
+Video segment 3,69.85
